@@ -15,7 +15,6 @@ Mochammad Afrizal Santoso             (25051204233)
 
 Dafazi Trans adalah aplikasi web berbasis PHP dan MySQL yang dirancang untuk mengelola penjualan unit bus serta layanan jasa restorasi bus secara terintegrasi. Aplikasi ini mempermudah calon pelanggan dalam menelusuri katalog armada yang tersedia, mengajukan pemesanan atau permintaan restorasi, hingga melakukan konfirmasi pembayaran secara online, sekaligus menyediakan panel administrasi bagi pengelola untuk mengawasi data unit dan memverifikasi transaksi pelanggan.
 
-
 ---
 <img src="Screenshot%202026-12-10%20154056.png" width="100%">
 
