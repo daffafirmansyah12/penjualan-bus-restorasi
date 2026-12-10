@@ -2,9 +2,6 @@
 
 # Penjualan dan Restorasi Bus
 
-
-
-
 Muhammad Daffa Firmansyah      		    (25051204219)
 
 Achmad Zidan Firmansyah            		(25051204142)
@@ -13,7 +10,6 @@ M. Fahrizal haqq            		    (25051204099)
 
 Mochammad Afrizal Santoso             	(25051204233)
 
----
 
 ## 📖 Deskripsi Project
 
