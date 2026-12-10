@@ -57,7 +57,7 @@ npm run build
 
 ## 🏗️ Implementasi Materi PBP 
 
-Project ini dibangun di atas enam konsep PBO yang saling melengkapi.
+Project ini dibangun di atas konsep PBP yang saling melengkapi.
 
 ---
 
