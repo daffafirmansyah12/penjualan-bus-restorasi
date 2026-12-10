@@ -19,10 +19,40 @@ Dafazi Trans adalah aplikasi web berbasis PHP dan MySQL yang dirancang untuk men
 
 <img src="Screenshot%202026-12-10%20154111.png" width="100%">
 
+
 ## ✨ Fitur Utama
 
+### 👤 1. Pelanggan (User)
 
+| Fitur | Deskripsi |
+|---|---|
+| 🔐 **Autentikasi Pengguna** | Registrasi, login, logout, dan pengelolaan profil pengguna. |
+| 🚌 **Katalog Bus** | Menampilkan daftar bus beserta detail spesifikasi, harga, dan foto, dilengkapi fitur pencarian, filter, dan pengurutan. |
+| ⚖️ **Perbandingan Bus** | Membandingkan spesifikasi beberapa bus untuk membantu pelanggan menentukan pilihan. |
+| ❤️ **Wishlist** | Menyimpan daftar bus favorit yang ingin dilihat atau dipesan. |
+| 📝 **Pemesanan Bus** | Melakukan pemesanan bus dengan pilihan jumlah unit, warna, dan fasilitas tambahan. |
+| 💳 **Simulasi Pembiayaan** | Menghitung estimasi uang muka (DP) dan cicilan berdasarkan tenor serta bunga. |
+| 🔧 **Layanan Restorasi** | Melihat layanan restorasi bodi bus beserta kalkulator estimasi biaya dan waktu pengerjaan. |
+| 📋 **Pengajuan Restorasi** | Mengajukan layanan restorasi dengan mengisi informasi bus, kondisi kerusakan, foto, dan jadwal survei. |
+| 📊 **Monitoring Restorasi** | Melihat estimasi biaya, menyetujui atau menolak penawaran, serta memantau progres pengerjaan. |
+| 💰 **Pembayaran dan Invoice** | Melakukan pembayaran, mengunggah bukti transfer, melihat status pembayaran, dan mengakses invoice. |
+| 🖼️ **Galeri Restorasi** | Melihat dokumentasi hasil restorasi bus sebelum dan sesudah pengerjaan. |
+| 📜 **Riwayat Transaksi** | Melihat riwayat pemesanan bus, pengajuan restorasi, dan pembayaran. |
 
+### 🛡️ 2. Administrator (Admin)
+
+| Fitur | Deskripsi |
+|---|---|
+| 📊 **Dashboard Admin** | Menampilkan ringkasan data penjualan, pesanan, pembayaran, dan pengajuan restorasi. |
+| 🚌 **Manajemen Data Bus** | Menambah, melihat, mengubah, dan menghapus data bus. |
+| 🗂️ **Manajemen Kategori** | Mengelola kategori bus yang tersedia dalam sistem. |
+| 🔧 **Manajemen Layanan Restorasi** | Mengelola jenis layanan, harga awal, dan estimasi waktu pengerjaan. |
+| 📦 **Manajemen Pesanan** | Memantau dan mengelola transaksi pemesanan bus. |
+| 🛠️ **Manajemen Restorasi** | Mengelola pengajuan, menentukan estimasi biaya, mengatur jadwal, dan memperbarui progres pengerjaan restorasi. |
+| ✅ **Verifikasi Pembayaran** | Memeriksa bukti pembayaran serta menerima atau menolak pembayaran pelanggan. |
+| 🖼️ **Manajemen Galeri** | Menambahkan dan menghapus dokumentasi hasil restorasi. |
+| 👥 **Manajemen Pengguna** | Melihat dan mengelola data akun pelanggan. |
+| 📈 **Laporan Transaksi** | Melihat laporan penjualan bus dan pengajuan restorasi berdasarkan periode tertentu serta mengekspor laporan pesanan ke format CSV. |
 
 ---
 
