@@ -1,0 +1,2 @@
+Taruh foto banner beranda di folder ini (JPG/PNG/WebP, ukuran pas 1920x700 px, maks 2 MB per file; foto portrait/kotak otomatis diberi tepi blur).
+Urutan tampil mengikuti nama file: 01-xxx.jpg, 02-xxx.jpg, dst.

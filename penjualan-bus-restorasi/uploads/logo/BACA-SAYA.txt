@@ -1,0 +1,1 @@
+Taruh 1 file logo (PNG/SVG/WebP transparan, tinggi sekitar 84 px atau lebih) di folder ini. Tampil di kiri navbar menggantikan ikon bus. Jika lebih dari satu file, yang dipakai adalah file pertama menurut urutan nama.

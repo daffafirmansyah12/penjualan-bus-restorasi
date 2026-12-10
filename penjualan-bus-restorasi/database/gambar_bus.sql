@@ -1,0 +1,11 @@
+USE bus_db;
+UPDATE bus SET gambar = 'mini-19.jpg' WHERE nama = 'Mini Bus Executive 19 Seat';
+UPDATE bus SET gambar = 'mini-16.jpg' WHERE nama = 'Mini Bus Travel 16 Seat';
+UPDATE bus SET gambar = 'mini-12.jpg' WHERE nama = 'Mini Bus Luxury 12 Seat';
+UPDATE bus SET gambar = 'medium-31.jpg' WHERE nama = 'Medium Bus Pariwisata 31 Seat';
+UPDATE bus SET gambar = 'medium-35.jpg' WHERE nama = 'Medium Bus Antar Jemput 35 Seat';
+UPDATE bus SET gambar = 'big-59.jpg' WHERE nama = 'Big Bus Pariwisata 59 Seat';
+UPDATE bus SET gambar = 'big-45.jpg' WHERE nama = 'Big Bus Executive 45 Seat';
+UPDATE bus SET gambar = 'sleeper-22.jpg' WHERE nama = 'Big Bus Sleeper 22 Bed';
+UPDATE bus SET gambar = 'dd-premium.jpg' WHERE nama = 'Double Decker Premium';
+UPDATE bus SET gambar = 'dd-70.jpg' WHERE nama = 'Double Decker Wisata 70 Seat';

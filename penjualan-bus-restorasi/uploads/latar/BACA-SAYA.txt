@@ -1,0 +1,3 @@
+Taruh 1 foto latar beranda di folder ini (JPG/PNG/WebP, rekomendasi 1920x1080 px, maks 2 MB).
+Foto ini tampil samar di belakang bagian 'Jual Beli Bus', kotak intro, dan footer atas.
+Jika lebih dari satu file, yang dipakai adalah file pertama menurut urutan nama.
