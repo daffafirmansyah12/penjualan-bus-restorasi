@@ -4,7 +4,6 @@
 
 
 
----
 
 Muhammad Daffa Firmansyah      		    (25051204219)
 
@@ -21,8 +20,9 @@ Mochammad Afrizal Santoso             	(25051204233)
 
 
 ---
-<img width="1280" height="714" alt="Screenshot 2026-06-05 195029" src="https://github.com/user-attachments/assets/673bae3b-7c7c-4c0d-b083-4aecd701e89f" />
-<img width="1281" height="716" alt="Screenshot 2026-06-05 201600" src="https://github.com/user-attachments/assets/29541e3e-a955-4a23-8a8e-0d3600edcb43" />
+<img src="Screenshot%202026-12-10%20154056.png" width="100%">
+
+<img src="Screenshot%202026-12-10%20154111.png" width="100%">
 
 ## ✨ Fitur Utama
 
