@@ -8,10 +8,10 @@ Project kelompok mata kuliah Pemrograman Berbasis Platform (PBP).
 ## Anggota Kelompok
 | No | Nama | Bagian |
 |----|------|--------|
-| 1 | (isi nama) | Fondasi, auth, keamanan, hosting |
-| 2 | (isi nama) | Katalog, layanan restorasi (publik dan pelanggan), tampilan |
-| 3 | (isi nama) | Pemesanan bus dan pembayaran |
-| 4 | (isi nama) | Panel admin |
+| 1 | daffa | Fondasi, auth, keamanan, hosting |
+| 2 | zidan | Katalog, layanan restorasi (publik dan pelanggan), tampilan |
+| 3 | fahri | Pemesanan bus dan pembayaran |
+| 4 | afrizal | Panel admin |
 
 ## Fitur Utama
 - Register, login, logout, dan profil (peran admin dan pelanggan)
