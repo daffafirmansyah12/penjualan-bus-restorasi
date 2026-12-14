@@ -89,5 +89,45 @@ npm run build
 
 Project ini dibangun di atas konsep PBP yang saling melengkapi.
 
+1. PHP 8.2.12
+Digunakan sebagai bahasa pemrograman sisi server untuk menjalankan logika aplikasi, seperti:
+- Mengelola autentikasi pengguna (login dan registrasi).
+- Memproses pemesanan bus.
+- Mengelola transaksi pembayaran.
+- Menghitung simulasi pembiayaan.
+- Mengelola data restorasi bus.
+- Menjalankan fitur administrator.
+
+2. MySQL  Database
+Digunakan untuk menyimpan dan mengelola data aplikasi, seperti:
+- Data pengguna.
+- Data bus.
+- Data kategori bus.
+- Data pemesanan.
+- Data pembayaran.
+- Data pengajuan restorasi.
+- Riwayat transaksi.
+
+3. HTML5
+Digunakan untuk membangun struktur halaman website, seperti katalog bus, halaman login, dashboard admin, dan halaman pemesanan.
+
+4. CSS3
+Digunakan untuk mengatur tampilan website, termasuk warna, ukuran elemen, tata letak, dan desain antarmuka.
+
+5. JavaScript
+Digunakan untuk memberikan interaktivitas pada halaman website, seperti:
+- Menampilkan jam secara real-time.
+- Memberikan interaksi pada elemen website.
+- Mendukung fungsi interaktif pada halaman.
+
+6. Bootstrap 5.3.3
+Digunakan untuk membantu membangun antarmuka website yang responsif dan konsisten, termasuk navbar, grid system, tombol, form, dan komponen lainnya.
+
+7. Node.js (JavaScript Runtime)
+Digunakan sebagai runtime environment untuk menjalankan tooling JavaScript dalam proses pengembangan frontend. Node.js bukan backend utama aplikasi.
+
+8. NPM (Package Manager)
+Digunakan untuk mengelola dependensi JavaScript dan menjalankan perintah pengembangan, seperti npm install dan npm run build.
+
 ---
 
